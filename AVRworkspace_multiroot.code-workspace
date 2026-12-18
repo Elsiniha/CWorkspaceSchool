@@ -1,0 +1,49 @@
+{
+    "folders": [
+        {
+            "name": "WorkspaceInfo",
+            "path": "_WorkspaceInfo"
+        },
+        {
+            "name": "00_AVR_Project_Template",
+            "path": "00_AVR_Project_Template"
+        },
+        {
+            "path": "01_LED_example"
+        },
+        {
+            "path": "02_StateMachineExercise"
+        }
+    ],
+    "settings": {
+        "explorer.confirmDragAndDrop": false,
+        "explorer.confirmDelete": true,
+        "actionButtons": {
+            "defaultColor": "#ff0034",
+            "loadNpmCommands": false,
+            "reloadButton": "♻️",
+            "commands": [
+                {
+                    "name": "$(file-code) Compile ",
+                    "color": "white",
+                    "command": "cd '${fileDirname}\\..';make compile"
+                },
+                {
+                    "name": "$(tools) Build",
+                    "color": "orange",
+                    "command": "cd '${fileDirname}\\..';make build"
+                },
+                {
+                    "name": "$(triangle-right) Flash",
+                    "color": "orange",
+                    "command": "cd '${fileDirname}\\..';make flash"
+                },
+                {
+                    "name": "$(trash) Clean",
+                    "color": "red",
+                    "command": "cd '${fileDirname}\\..';make clean"
+                }
+            ]
+        }
+    }
+}
