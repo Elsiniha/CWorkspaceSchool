@@ -13,6 +13,9 @@
         },
         {
             "path": "02_StateMachineExercise"
+        },
+        {
+            "path": "03_StateMachineRolltreppe"
         }
     ],
     "settings": {
